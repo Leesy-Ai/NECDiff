@@ -1,1 +1,2 @@
-# NECDiff-Extended-Version
+# NECDiff
+Node–Edge Coupled Discrete Diffusion for Graph Generation
